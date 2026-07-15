@@ -1,75 +1,32 @@
-# Compiled source #
-######################
-*.com
-*.class
-*.dll
+# Build
+build/
+out/
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# IDEs
+.idea/
+.vscode/
+
+# Binaries
 *.exe
-*.o
-*.so
-*.deb
-*.rpm
-*.msi
-*.msm
-*.msp
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.lib
 
-# Archives #
-######################
-*.7z
-*.dmg
-*.gz
-*.iso
-*.jar
-*.rar
-*.tar
-*.zip
-*.bzip
-*.bz2
-*.xz
-*.lzma
-*.cab
-
-# Backups #
-######################
-*.bak
-
-# Logs and databases #
-######################
-*.log
-*.sql
-*.sqlite
-
-# OS generated files #
-######################
+# macOS
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-Desktop.ini
-$RECYCLE.BIN/
-.AppleDouble
-.LSOverride
-.AppleDB
-.AppleDesktop
-Network Trash Folder
-Temporary Items
-.directory
 
-# CVS #
-######################
-/CVS/*
-*/CVS/*
-.cvsignore
-*/.cvsignore
-
-# Mercurial/HG #
-######################
-/.hg/*
-*/.hg/*
-.hgignore
-
-# SVN #
-######################
-.svn/
+# Linux
+*.o

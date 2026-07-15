@@ -2,7 +2,7 @@ MagicEMX -- the newly refined PS4, Xbone and iOS emulation/simulation software s
 
 More in-depth details to be added soon....
 
-#Build Instructions#
+# Build Instructions
 
 git clone https://github.com/ghaststeam/MagicEMX
 
